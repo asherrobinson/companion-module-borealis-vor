@@ -157,7 +157,7 @@ function sendAttributeMessage(
 }
 
 function constructAddress(msgType: MessageType, osc_id: number) {
-	const oscIDInclude = osc_id > 1 ? osc_id + '/' : ''
+	const oscIDInclude = osc_id >= 1 ? osc_id + '/' : ''
 
 	switch (msgType) {
 		case MessageType.RecStart:
